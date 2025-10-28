@@ -1,0 +1,121 @@
+body {
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  text-align: center;
+  max-width: 900px;
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
+.game-layout {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.left-panel {
+  flex: 0 0 360px;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-template-rows: repeat(3, 100px);
+  gap: 10px;
+  margin: 20px auto;
+}
+
+.cell {
+  background: white;
+  border-radius: 12px;
+  font-size: 2.5em;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  transition: background 0.3s;
+}
+
+.cell:hover {
+  background: #e0e0e0;
+}
+
+.status {
+  font-size: 1.2em;
+  margin: 10px 0;
+}
+
+button {
+  margin-top: 10px;
+  padding: 8px 16px;
+  font-size: 1em;
+  border: none;
+  border-radius: 6px;
+  background: #007bff;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Chat panel styles */
+.chat-panel {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  width: 300px;
+  height: 480px;
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+}
+
+.chat-panel h3 {
+  margin-top: 0;
+}
+
+.chat-log {
+  flex-grow: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-right: 6px;
+}
+
+.chat-msg {
+  padding: 8px 12px;
+  border-radius: 12px;
+  max-width: 80%;
+  word-wrap: break-word;
+}
+
+.chat-msg.ai {
+  align-self: flex-start;
+  background: #e9f1ff;
+  border-left: 4px solid #007bff;
+}
+
+.chat-msg.player {
+  align-self: flex-end;
+  background: #dcf8c6;
+  border-right: 4px solid #34a853;
+}

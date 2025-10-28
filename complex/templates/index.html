@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tic Tac Toe vs AI</title>
+
+  <!-- Link CSS using Flask’s static route -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <div class="container">
+    <h1>Tic Tac Toe</h1>
+
+    <div class="game-layout">
+      <div class="left-panel">
+        <div class="setup">
+          <label>Choose your symbol:</label>
+          <select id="playerSymbol">
+            <option value="X">X</option>
+            <option value="O">O</option>
+          </select>
+
+          <label>Difficulty:</label>
+          <select id="difficulty">
+            <option value="easy">Easy</option>
+            <option value="medium" selected>Medium</option>
+            <option value="hard">Hard</option>
+          </select>
+
+          <button id="startBtn">Start Game</button>
+        </div>
+
+        <div id="board" class="board hidden"></div>
+
+        <div id="status" class="status"></div>
+        <button id="resetBtn" class="hidden">Play Again</button>
+      </div>
+
+      <div class="chat-panel">
+        <h3>🤖 AI Chat</h3>
+        <div id="chatLog" class="chat-log"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Link JS using Flask’s static route -->
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
